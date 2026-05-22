@@ -1,0 +1,18 @@
+.DS_Store
+
+# Local config
+gatorconfig.json
+
+# Go build artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage
+coverage.out
